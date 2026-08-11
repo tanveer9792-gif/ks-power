@@ -1,0 +1,6 @@
+{
+  "name": "KS Power - AC Repair & Service",
+  "description": "Professional AC service, repair, installation, diagnostic tools, quotation calculator, and booking platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
